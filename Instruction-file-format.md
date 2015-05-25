@@ -2,8 +2,8 @@ this is a very WIP - current formats servers POC purposes and it will definitive
 
 the basic concept should look like:
 ``` yaml
-config_item:  
-  description:
+- name: foo
+  description: foo bar baz
   environment:
     - global_var: value
   changes:
@@ -13,8 +13,8 @@ config_item:
     - operation: operation args
 ```
 where:  
-* **config_item** - basic object which should contain atomic change for image  
-* **description** - user friendly description of a change  
+* **name** - uniquely identifies a module - name-spacing is strongly recommend  
+* **description** - user friendly description of a change - optional
 * **changes** - list of modules performing configuration changes - modules are executed in a specified order  
 * **module** - an object representing type of change i.e. run command, XML edit, jboss-cli operation  
 * **operation** - a step in a module like: adding XML attribute, removing element, ...  
