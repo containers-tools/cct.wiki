@@ -2,7 +2,7 @@ this page is a very very wip - depends extremely on [Instruction file format](In
 
 ### create jboss admin user
 ``` yaml
-config_item:
+-  name: jboss/user/add_admin
    description: add administrator user
    changes:
      - jboss-cli:
@@ -11,7 +11,7 @@ config_item:
 
 ### create jboss regular user
 ``` yaml
-config_item:
+-  name: jboss/user/add_regular
    description: add regular user
    changes:
     - jboss:
@@ -22,7 +22,7 @@ config_item:
 
 #### configura ha
 ``` yaml
-config_item:
+-  name: jboss/os/eap/cluster
    description: configure HA
    changes:
    - jboss-openshift:
@@ -31,7 +31,7 @@ config_item:
 
 ### create a datasource based on env variables
 ``` yaml
-config_item:
+-  name: os/jboss/setup_datasource
    description: setup datasource
    environment:
      - file : standalone.xml
@@ -42,7 +42,7 @@ config_item:
 
 ### run some xml stuff and exc some shell
 ``` yaml
-config_item:
+- name: os/jboss/logging
   description: configures JBOSS logging to JSON  subject:
   environment:
     - file: “/path/to/file.xml”
