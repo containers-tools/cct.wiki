@@ -26,7 +26,7 @@ All variables are local to the object which defined them. and are overridden fro
 If there is a situation where you a module has argument foo and a variable foo exists in that scope it is automatically used if there is no foo argument specified for that module so following YAML:
 
 ``` yaml
-config_item:
+- name: jboss/os/logging
   description: configures JBOSS logging to JSON  subject:
   environment:
     - file: "/path/to/file.xml"
@@ -37,7 +37,7 @@ config_item:
 ```
 is equal to:
 ``` yaml
-config_item:
+- name: jboss/os/logging
   description: configures JBOSS logging to JSON  subject:
   changes:
     - xml:
