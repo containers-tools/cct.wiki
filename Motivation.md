@@ -11,4 +11,4 @@ We want to use this tool to help us manage docker builds and also to server as P
 The PoC should cover:
 * xml file handlings
 * shell script execution
-* custom jboss (adding manager user, configuring HA, …)
+* custom jboss modules(adding manager user, configuring HA, …)
