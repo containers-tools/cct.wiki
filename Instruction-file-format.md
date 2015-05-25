@@ -4,7 +4,7 @@ the basic concept should look like:
 ``` yaml
 config_item:  
   description:
-  environmet:
+  environment:
     - global_var: value
   changes:
     - module:
@@ -13,11 +13,11 @@ config_item:
     - operation: operation args
 ```
 where:  
-**config_item** - basic object which should contain atomic change for image  
-**description** - user friendly description of a change  
-**changes** - list of modules performing configuration changes - modules are executed in a specified order  
-**module** - an object representing type of change i.e. run command, XML edit, jboss-cli operation  
-**operation** - a step in a module like: adding XML attribute, removing element, ...  
+* **config_item** - basic object which should contain atomic change for image  
+* **description** - user friendly description of a change  
+* **changes** - list of modules performing configuration changes - modules are executed in a specified order  
+* **module** - an object representing type of change i.e. run command, XML edit, jboss-cli operation  
+* **operation** - a step in a module like: adding XML attribute, removing element, ...  
 
 ### Environment scope:
 All variables are local to the object which defined them. and are overridden from top to bottom. So if there is same variable in module scope that value is used in module.
