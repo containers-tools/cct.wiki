@@ -8,7 +8,7 @@ the basic concept should look like:
     - global_var: value
   changes:
     - module:
-        environment:
+      - environment:
           - module_var: value
       - operation: operation args
 ```
