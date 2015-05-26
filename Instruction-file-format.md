@@ -8,9 +8,9 @@ the basic concept should look like:
     - global_var: value
   changes:
     - module:
-      environment:
-        - module_var: value
-    - operation: operation args
+        environment:
+          - module_var: value
+      - operation: operation args
 ```
 where:  
 * **name** - uniquely identifies a module - name-spacing is strongly recommend  
