@@ -18,6 +18,7 @@ where:
 * **changes** - list of modules performing configuration changes - modules are executed in a specified order  
 * **module** - an object representing type of change i.e. run command, XML edit, jboss-cli operation  
 * **operation** - a step in a module like: adding XML attribute, removing element, ...  
+* **environment** - a list of variables - can be global for a change or local for any module
 
 ### Environment scope:
 All variables are local to the object which defined them. and are overridden from top to bottom. So if there is same variable in module scope that value is used in module.
