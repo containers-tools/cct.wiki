@@ -2,7 +2,7 @@ There are two main types of environment variables in CCT
 
 ##  YAML file Environment 
 These variables are defined in YAML files containing configuration instructions. 
-You can read more about them in [[Intruction File formar|Instruction-file-format]]
+You can read more about them in [[Intruction File format|Instruction-file-format]]
 
 ## Process environment (like $HOME, $PATH)
 These variables are read from the process running cct. You can reference them using a **$** sign same as yaml variables and these variables have top priority.
